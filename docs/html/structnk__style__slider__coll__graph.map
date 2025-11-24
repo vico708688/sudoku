@@ -1,0 +1,26 @@
+<map id="nk_style_slider" name="nk_style_slider">
+<area shape="rect" id="Node000001" title=" " alt="" coords="320,747,429,772"/>
+<area shape="rect" id="Node000002" href="$structnk__style__item.html" title=" " alt="" coords="191,440,294,465"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="234,479,221,518,210,567,209,619,215,644,225,668,247,695,275,716,305,733,334,744,332,749,303,738,272,721,243,699,220,671,210,646,204,620,205,566,216,516,229,477"/>
+<area shape="rect" id="Node000009" href="$structnk__style__button.html" title=" " alt="" coords="317,613,432,638"/>
+<area shape="poly" id="edge11_Node000009_Node000002" title=" " alt="" coords="254,477,271,516,295,556,327,587,358,610,355,615,323,591,291,559,266,518,249,480"/>
+<area shape="rect" id="Node000003" href="$unionnk__style__item__data.html" title=" " alt="" coords="166,269,301,295"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="237,309,245,440,239,440,232,309"/>
+<area shape="rect" id="Node000004" href="$structnk__color.html" title=" " alt="" coords="30,181,101,207"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="42,218,19,246,11,263,8,281,8,626,10,638,17,649,41,669,79,688,125,705,228,731,320,748,319,753,227,736,123,710,77,693,39,674,13,652,5,640,3,627,3,280,6,261,14,243,38,214"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,211,164,243,212,267,209,272,161,248,98,215"/>
+<area shape="poly" id="edge12_Node000009_Node000004" title=" " alt="" coords="72,220,85,272,106,342,137,418,158,454,181,488,200,510,218,526,264,555,312,579,360,610,357,615,309,584,261,560,215,530,197,514,177,491,153,457,133,420,101,344,79,274,67,221"/>
+<area shape="rect" id="Node000005" href="$structnk__image.html" title=" " alt="" coords="235,93,314,119"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="273,133,264,185,249,246,241,270,236,268,244,245,259,184,268,132"/>
+<area shape="rect" id="Node000007" href="$structnk__nine__slice.html" title=" " alt="" coords="125,181,227,207"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="251,129,232,145,190,183,186,179,229,141,248,125"/>
+<area shape="rect" id="Node000006" href="$unionnk__handle.html" title=" " alt="" coords="311,5,393,31"/>
+<area shape="poly" id="edge15_Node000001_Node000006" title=" " alt="" coords="407,23,472,34,542,50,572,61,597,73,614,88,620,104,620,627,615,657,600,682,578,703,552,720,490,743,430,755,429,750,489,738,549,715,575,699,596,679,610,655,615,626,615,105,609,91,594,77,570,66,540,55,471,39,406,28"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="312,39,293,56,283,75,279,94,273,93,278,73,289,53,309,35"/>
+<area shape="poly" id="edge14_Node000009_Node000006" title=" " alt="" coords="355,45,355,105,355,454,362,545,375,612,369,613,357,546,349,454,349,105,349,45"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="194,217,228,267,223,270,189,220"/>
+<area shape="rect" id="Node000008" href="$structnk__vec2.html" title=" " alt="" coords="431,440,502,465"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="481,477,492,513,501,575,501,626,495,650,486,673,451,724,435,739,416,749,414,744,432,734,447,721,481,671,490,648,496,625,496,575,487,514,476,479"/>
+<area shape="poly" id="edge13_Node000009_Node000008" title=" " alt="" coords="438,475,417,493,400,515,388,540,382,568,377,613,372,612,376,567,383,539,395,512,413,489,434,471"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="377,652,377,747,372,747,372,652"/>
+</map>

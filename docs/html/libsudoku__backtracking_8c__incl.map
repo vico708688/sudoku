@@ -1,0 +1,16 @@
+<map id="source/libsudoku_backtracking.c" name="source/libsudoku_backtracking.c">
+<area shape="rect" id="Node000001" title="Backtracking algorithm to solve a grid." alt="" coords="86,5,298,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,67,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,33,75,75,73,70,166,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="91,79,155,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="182,33,145,71,141,67,179,29"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="205,225,280,251"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="197,30,239,211,234,212,192,32"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="229,79,288,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="205,29,240,67,237,70,201,33"/>
+<area shape="rect" id="Node000006" href="$libsudoku__backtracking_8h_source.html" title=" " alt="" coords="313,79,482,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="226,28,352,72,350,77,224,33"/>
+<area shape="rect" id="Node000007" href="$libsudoku__types_8h.html" title="Types related to grid modelling." alt="" coords="282,152,409,177"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="391,106,364,142,360,139,387,103"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="330,180,272,219,269,215,327,175"/>
+</map>

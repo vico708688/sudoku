@@ -1,0 +1,20 @@
+<map id="nk_style_progress" name="nk_style_progress">
+<area shape="rect" id="Node000001" title=" " alt="" coords="78,533,206,559"/>
+<area shape="rect" id="Node000002" href="$structnk__style__item.html" title=" " alt="" coords="137,372,240,397"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,411,148,534,143,532,179,410"/>
+<area shape="rect" id="Node000003" href="$unionnk__style__item__data.html" title=" " alt="" coords="157,269,292,295"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="227,309,218,349,202,373,197,370,213,347,221,308"/>
+<area shape="rect" id="Node000004" href="$structnk__color.html" title=" " alt="" coords="71,181,141,207"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="106,221,98,319,98,348,107,403,119,456,141,533,136,534,114,457,102,404,93,348,93,319,101,220"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="122,217,146,243,167,257,190,267,188,272,165,261,143,247,118,220"/>
+<area shape="rect" id="Node000005" href="$structnk__image.html" title=" " alt="" coords="157,93,236,119"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="202,132,211,206,224,269,219,270,206,207,196,133"/>
+<area shape="rect" id="Node000007" href="$structnk__nine__slice.html" title=" " alt="" coords="261,181,362,207"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="225,125,297,179,294,183,221,129"/>
+<area shape="rect" id="Node000006" href="$unionnk__handle.html" title=" " alt="" coords="5,5,87,31"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="39,44,31,73,27,105,27,386,30,410,38,433,65,474,98,508,127,531,124,535,94,512,61,478,33,435,25,411,22,386,22,105,26,72,34,43"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="79,35,178,91,175,95,77,40"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="292,218,239,271,235,267,288,214"/>
+<area shape="rect" id="Node000008" href="$structnk__vec2.html" title=" " alt="" coords="264,372,335,397"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="302,412,294,462,283,488,267,511,239,530,207,541,206,536,236,526,263,507,278,486,289,460,297,411"/>
+</map>

@@ -1,0 +1,35 @@
+<map id="source/gui_utils.c" name="source/gui_utils.c">
+<area shape="rect" id="Node000001" title="Graphical user interface additional functions." alt="" coords="424,5,548,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="547,299,609,324"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="517,28,549,48,565,61,576,77,588,104,595,133,600,191,595,244,587,286,582,285,590,244,594,191,590,134,583,106,572,80,561,65,546,52,514,33"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="326,79,390,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="467,33,392,74,390,69,464,28"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="414,79,473,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="481,32,459,68,455,66,477,30"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="497,79,563,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="496,30,518,66,513,68,491,32"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="467,372,542,397"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="520,28,561,47,605,76,624,94,640,115,650,138,654,163,654,239,653,266,648,286,639,305,623,326,591,352,556,370,554,365,588,347,619,322,634,302,643,285,648,265,649,239,649,164,645,139,635,117,620,98,601,80,558,52,518,33"/>
+<area shape="rect" id="Node000007" href="$libsudoku_8h_source.html" title=" " alt="" coords="214,79,302,104"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="450,33,309,77,307,72,449,28"/>
+<area shape="rect" id="Node000008" href="$libsudoku__grid_8h_source.html" title=" " alt="" coords="447,225,563,251"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="293,102,345,122,401,150,446,182,484,214,481,218,443,186,398,154,343,127,291,107"/>
+<area shape="rect" id="Node000010" href="$libsudoku__simplesolve_8h_source.html" title=" " alt="" coords="5,152,169,177"/>
+<area shape="poly" id="edge12_Node000007_Node000010" title=" " alt="" coords="232,106,129,149,127,144,230,102"/>
+<area shape="rect" id="Node000011" href="$libsudoku__backtracking_8h_source.html" title=" " alt="" coords="115,225,284,251"/>
+<area shape="poly" id="edge14_Node000007_Node000011" title=" " alt="" coords="256,105,212,213,207,211,251,103"/>
+<area shape="rect" id="Node000012" href="$libsudoku__create_8h_source.html" title=" " alt="" coords="257,152,387,177"/>
+<area shape="poly" id="edge16_Node000007_Node000012" title=" " alt="" coords="271,103,305,140,301,144,267,106"/>
+<area shape="poly" id="edge8_Node000008_Node000002" title=" " alt="" coords="519,249,558,287,554,291,515,253"/>
+<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="507,251,507,358,502,358,502,251"/>
+<area shape="rect" id="Node000009" href="$libsudoku__types_8h.html" title="Types related to grid modelling." alt="" coords="259,299,385,324"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="476,253,366,296,364,291,474,248"/>
+<area shape="poly" id="edge11_Node000009_Node000006" title=" " alt="" coords="352,322,463,364,461,369,350,327"/>
+<area shape="poly" id="edge13_Node000010_Node000009" title=" " alt="" coords="88,177,89,213,94,232,104,249,134,273,170,290,208,301,245,307,244,312,207,306,168,295,131,278,100,252,89,234,84,214,83,178"/>
+<area shape="poly" id="edge15_Node000011_Node000009" title=" " alt="" coords="220,248,292,289,289,294,218,253"/>
+<area shape="poly" id="edge19_Node000012_Node000008" title=" " alt="" coords="352,175,463,218,461,223,350,180"/>
+<area shape="poly" id="edge18_Node000012_Node000009" title=" " alt="" coords="325,178,325,285,319,285,319,178"/>
+<area shape="poly" id="edge20_Node000012_Node000011" title=" " alt="" coords="304,180,232,221,230,216,301,175"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="360,225,423,251"/>
+<area shape="poly" id="edge17_Node000012_Node000013" title=" " alt="" coords="335,176,373,214,369,217,332,180"/>
+</map>

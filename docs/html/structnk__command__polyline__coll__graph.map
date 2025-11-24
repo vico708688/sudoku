@@ -1,0 +1,9 @@
+<map id="nk_command_polyline" name="nk_command_polyline">
+<area shape="rect" id="Node000001" title=" " alt="" coords="89,93,240,119"/>
+<area shape="rect" id="Node000002" href="$structnk__command.html" title=" " alt="" coords="5,5,105,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,38,117,67,150,91,146,95,114,71,77,42"/>
+<area shape="rect" id="Node000003" href="$structnk__color.html" title=" " alt="" coords="129,5,200,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,45,167,93,162,93,162,45"/>
+<area shape="rect" id="Node000004" href="$structnk__vec2i.html" title=" " alt="" coords="225,5,299,31"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="240,42,180,95,176,91,237,38"/>
+</map>

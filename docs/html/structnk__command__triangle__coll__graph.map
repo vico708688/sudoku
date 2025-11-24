@@ -1,0 +1,9 @@
+<map id="nk_command_triangle" name="nk_command_triangle">
+<area shape="rect" id="Node000001" title=" " alt="" coords="91,123,241,148"/>
+<area shape="rect" id="Node000002" href="$structnk__command.html" title=" " alt="" coords="5,5,105,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,41,93,69,118,97,149,120,146,125,115,101,89,72,68,44"/>
+<area shape="rect" id="Node000003" href="$structnk__vec2i.html" title=" " alt="" coords="129,5,203,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="169,44,169,123,163,123,163,44"/>
+<area shape="rect" id="Node000004" href="$structnk__color.html" title=" " alt="" coords="228,5,299,31"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="247,43,178,124,174,121,243,40"/>
+</map>

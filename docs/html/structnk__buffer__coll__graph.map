@@ -1,0 +1,11 @@
+<map id="nk_buffer" name="nk_buffer">
+<area shape="rect" id="Node000001" title=" " alt="" coords="161,211,237,236"/>
+<area shape="rect" id="Node000002" href="$structnk__buffer__marker.html" title=" " alt="" coords="5,123,128,148"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="97,153,182,208,179,213,94,158"/>
+<area shape="rect" id="Node000003" href="$structnk__allocator.html" title=" " alt="" coords="153,123,245,148"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="201,162,201,210,196,210,196,162"/>
+<area shape="rect" id="Node000004" href="$unionnk__handle.html" title=" " alt="" coords="158,5,239,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="201,44,201,123,196,123,196,44"/>
+<area shape="rect" id="Node000005" href="$structnk__memory.html" title=" " alt="" coords="269,123,360,148"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="290,158,216,213,213,208,287,154"/>
+</map>

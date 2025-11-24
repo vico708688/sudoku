@@ -1,0 +1,9 @@
+<map id="nk_convert_config" name="nk_convert_config">
+<area shape="rect" id="Node000001" title=" " alt="" coords="31,181,159,207"/>
+<area shape="rect" id="Node000002" href="$structnk__draw__null__texture.html" title=" " alt="" coords="23,93,168,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,133,98,181,93,181,93,133"/>
+<area shape="rect" id="Node000003" href="$unionnk__handle.html" title=" " alt="" coords="5,5,87,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="59,42,74,68,89,92,85,95,69,71,55,44"/>
+<area shape="rect" id="Node000004" href="$structnk__vec2.html" title=" " alt="" coords="111,5,181,31"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="135,44,119,71,105,94,100,92,114,68,130,41"/>
+</map>

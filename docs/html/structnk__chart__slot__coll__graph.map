@@ -1,0 +1,7 @@
+<map id="nk_chart_slot" name="nk_chart_slot">
+<area shape="rect" id="Node000001" title=" " alt="" coords="37,108,137,133"/>
+<area shape="rect" id="Node000002" href="$structnk__color.html" title=" " alt="" coords="5,5,76,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="47,44,59,83,77,106,73,110,54,85,41,45"/>
+<area shape="rect" id="Node000003" href="$structnk__vec2.html" title=" " alt="" coords="100,5,171,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="127,44,108,85,96,109,91,106,104,83,122,42"/>
+</map>
